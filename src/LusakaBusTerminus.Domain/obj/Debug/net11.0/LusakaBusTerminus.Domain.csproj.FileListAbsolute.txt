@@ -1,0 +1,12 @@
+C:\Users\HP\LusakaBusTerminus\src\LusakaBusTerminus.Domain\bin\Debug\net11.0\LusakaBusTerminus.Domain.deps.json
+C:\Users\HP\LusakaBusTerminus\src\LusakaBusTerminus.Domain\bin\Debug\net11.0\LusakaBusTerminus.Domain.dll
+C:\Users\HP\LusakaBusTerminus\src\LusakaBusTerminus.Domain\bin\Debug\net11.0\LusakaBusTerminus.Domain.pdb
+C:\Users\HP\LusakaBusTerminus\src\LusakaBusTerminus.Domain\obj\Debug\net11.0\LusakaBusTerminus.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\LusakaBusTerminus\src\LusakaBusTerminus.Domain\obj\Debug\net11.0\LusakaBusTerminus.Domain.AssemblyInfoInputs.cache
+C:\Users\HP\LusakaBusTerminus\src\LusakaBusTerminus.Domain\obj\Debug\net11.0\LusakaBusTerminus.Domain.AssemblyInfo.cs
+C:\Users\HP\LusakaBusTerminus\src\LusakaBusTerminus.Domain\obj\Debug\net11.0\LusakaBusTerminus.Domain.csproj.CoreCompileInputs.cache
+C:\Users\HP\LusakaBusTerminus\src\LusakaBusTerminus.Domain\obj\Debug\net11.0\LusakaBusTerminus.Domain.dll
+C:\Users\HP\LusakaBusTerminus\src\LusakaBusTerminus.Domain\obj\Debug\net11.0\refint\LusakaBusTerminus.Domain.dll
+C:\Users\HP\LusakaBusTerminus\src\LusakaBusTerminus.Domain\obj\Debug\net11.0\LusakaBusTerminus.Domain.pdb
+C:\Users\HP\LusakaBusTerminus\src\LusakaBusTerminus.Domain\obj\Debug\net11.0\ref\LusakaBusTerminus.Domain.dll
+C:\Users\HP\LusakaBusTerminus\src\LusakaBusTerminus.Domain\obj\Debug\net11.0\LusakaBu.809A0D02.Up2Date

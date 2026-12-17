@@ -1,0 +1,11 @@
+@LusakaBusTerminus_HostAddress = http://localhost:5266
+
+GET {{LusakaBusTerminus_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{LusakaBusTerminus_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
